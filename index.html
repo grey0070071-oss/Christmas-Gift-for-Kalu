@@ -34,14 +34,12 @@ p{line-height:1.8;color:#eee7dc;margin:9px 0}
 @keyframes spin{to{transform:rotate(360deg)}}
 .songinfo{flex:1;min-width:180px}.songinfo strong{font:22px Georgia,serif}.songinfo small{display:block;color:var(--muted);margin-top:5px}
 audio{width:100%;margin-top:18px;accent-color:var(--gold)}
-
 .wish-box{max-width:620px;margin:18px auto 0;text-align:center}
 .wish-box textarea{display:block;width:100%;resize:vertical;min-height:105px;padding:16px 18px;border:1px solid #f4c66a66;border-radius:15px;background:#101b19aa;color:var(--ink);font:16px/1.6 system-ui,sans-serif;outline:none}
 .wish-box textarea::placeholder{color:#c8c2b899}
 .wish-box textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px #f4c66a18}
 .wish-box button{min-width:110px}
 .wish-response{min-height:30px;margin:14px 0 0;color:var(--gold);font:italic 21px Georgia,serif}
-
 button{border:0;border-radius:30px;background:var(--gold);color:#211b13;padding:12px 20px;font-weight:700;cursor:pointer;margin-top:12px}
 .footer{text-align:center;padding:35px 0 5px;color:#c9bda9;font-size:13px}
 .big{font:italic 30px Georgia,serif;color:var(--gold);text-align:center;margin:22px 0}
@@ -57,14 +55,12 @@ button{border:0;border-radius:30px;background:var(--gold);color:#211b13;padding:
     <div class="subtitle">Haan bhai, tere liye hi hai. Idhar aa zara. 😭</div>
     <div class="stamp">CERTIFIED GC ENTERTAINER</div>
   </header>
-
   <section>
     <h2>Ek baat bolun, suar?</h2>
     <p class="note">Tu bohot sahi banda hai bhai. Suar suar bolta rehta hai, beizzati karne ka koi mauka nahi chhodta, lekin dil ka saaf insaan hai tu. 😭</p>
     <p class="note">Pure GC mein sabse funny banda tu hi lagta hai. Kabhi kabhi lagta hai GC chal hi tere entertainment ke bharose raha hai. Tere bina maza aadha ho jaaye.</p>
     <p class="note">Apna pyaara bhai hai tu. Love uhhh bhaii! ❤️</p>
   </section>
-
   <section>
     <h2>Ab tareef bhi sun le</h2>
     <div class="cards">
@@ -74,19 +70,17 @@ button{border:0;border-radius:30px;background:var(--gold);color:#211b13;padding:
       <div class="card"><div class="emoji">🤝</div><b>Apna bhai</b><p>Roast alag cheez hai, par banda dil ka saaf hai. Respect aur pyaar dono.</p></div>
     </div>
   </section>
-
   <section>
-    <source src="Aaye_Ho_Meri_Zindagi_Mein.mp3" type="audio/mpeg">
+    <h2>Tere naam ek gaana 🎶</h2>
     <div class="song">
       <div class="disc" id="disc">♪</div>
       <div class="songinfo"><strong>Aaye Ho Meri Zindagi Mein</strong><small>Ek gaana meri Kalu Darling ke naam. Zyada khush mat hona. 😭</small></div>
     </div>
     <audio id="track" controls preload="metadata">
-      <source src="aaye-ho-meri-zindagi-mein.mp3" type="audio/mpeg">
+      <source src="./Aaye_Ho_Meri_Zindagi_Mein.mp3" type="audio/mpeg">
       Your browser does not support audio playback.
     </audio>
   </section>
-
 
   <section class="wish-section">
     <h2>Wishing Well ✨</h2>
@@ -97,13 +91,11 @@ button{border:0;border-radius:30px;background:var(--gold);color:#211b13;padding:
       <p id="wishResponse" class="wish-response" aria-live="polite"></p>
     </div>
   </section>
-
   <div class="big">“Love uhhh bhaii, meri Kalu Darling.”</div>
   <div class="footer">Merry Christmas, Kaala Saand urf Sahil 🐂<br>Ab jaa, aur kisi ki beizzati kar. Bas FB mat karna. 😔</div>
 </div>
 <script>
 const audio=document.getElementById('track'),disc=document.getElementById('disc');
-
 const wishInput=document.getElementById('wishInput');
 const wishDone=document.getElementById('wishDone');
 const wishResponse=document.getElementById('wishResponse');
@@ -118,7 +110,6 @@ wishDone.addEventListener('click',()=>{
   wishDone.disabled=true;
   wishDone.textContent='Done ✓';
 });
-
 audio.addEventListener('play',()=>disc.classList.add('playing'));
 audio.addEventListener('pause',()=>disc.classList.remove('playing'));
 audio.addEventListener('ended',()=>disc.classList.remove('playing'));
